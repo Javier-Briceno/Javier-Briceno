@@ -14,6 +14,9 @@ I mostly work with Python, data and AI tools.
 - **[watch-video](https://github.com/Javier-Briceno/watch-video)**: lets
   Claude Code and Codex watch a local video through timestamped frames and a
   transcript. Tested in CI on Windows, macOS and Linux.
+- **[SQL Learning Platform](https://github.com/Javier-Briceno/SQL-Learning-Platform)**:
+  a university team project for practising SQL. I built part of the login and
+  the parts where a language model writes exercises and evaluates answers.
 
 ## Research and open source
 
