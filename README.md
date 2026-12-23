@@ -20,6 +20,11 @@ email replies. I also work on recommender systems.
   October 2026, about 1 in 100 values was wrong, and 29 tenders had at least
   one wrong value. The code is private. The page shows a real tender, what was
   read from it and one requirement that was missed.
+- **[SQL Learning Platform](https://github.com/Javier-Briceno/SQL-Learning-Platform)**:
+  a university team project for practising SQL, with Angular, NestJS and
+  PostgreSQL. The interface is in German. I built part of the login and the
+  parts where a language model writes exercises and evaluates answers. After
+  the course I added access checks to the backend and tests for them.
 - **[quote-checked-extraction](https://github.com/Javier-Briceno/quote-checked-extraction)**:
   a prototype that collects facts from an organisation's website with a
   language model. The model has to quote the words behind each value, and the program rejects the
