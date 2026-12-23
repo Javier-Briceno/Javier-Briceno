@@ -1,6 +1,6 @@
 # Javier Briceño Ticona
 
-Computer science student at the University of Siegen, expected to finish my
+Computer science student at the University of Siegen. I expect to finish my
 bachelor's degree in September 2027. I speak Spanish (native), German (C1) and
 English (C1).
 
