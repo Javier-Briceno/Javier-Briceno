@@ -1,21 +1,43 @@
 # Javier Briceño Ticona
 
-Computer science student. Recent work includes auditing LLM-generated recommender-system experiments and building data-processing tools with Python, TypeScript, and SQL.
+Computer science student at the University of Siegen. I expect to finish my
+bachelor's degree in September 2027. I speak Spanish (native), German (C1) and
+English (C1).
 
-## Research
+I build Python tools that extract requirements from tender documents and draft
+email replies. I also work on recommender systems.
 
-**[Can AI Run Its Own Experiments? An Artifact-Based Replication and Reliability Evaluation of AutoRecLab](https://www.researchgate.net/publication/411988860_Can_AI_Run_Its_Own_Experiments_An_Artifact-Based_Replication_and_Reliability_Evaluation_of_AutoRecLab)**  
-Preprint, 2026 — Javier Briceño Ticona, Dylan Fandio, Jawdat Alqawi
+## Projects
 
-Contribution: executed the experimental runs; developed the audit scripts and positive control; inspected and organized the research artifacts; and led the manuscript rewrite.
+- **[mail-mcp](https://github.com/Javier-Briceno/mail-mcp)**: lets an AI
+  assistant search and read my Gmail and IMAP mailboxes and write drafts,
+  including replies in an existing conversation. It cannot send emails. Tested
+  in CI on Windows and Linux.
+- **[SEACE Monitor](https://github.com/Javier-Briceno/seace-monitor)**: finds
+  public works tenders in Peru and reads their documents to list what a
+  company needs to apply, such as staff and experience. It is written in
+  Python and uses PostgreSQL. In an AI-assisted check of 146 tenders in
+  October 2026, about 1 in 100 values was wrong, and 29 tenders had at least
+  one wrong value. The code is private. The page shows a real tender, what was
+  read from it and one requirement that was missed.
+- **[quote-checked-extraction](https://github.com/Javier-Briceno/quote-checked-extraction)**:
+  a prototype that collects facts from an organisation's website with a
+  language model. The model has to quote the words behind each value, and the program rejects the
+  value if those words are not on the page. The example uses invented pages
+  and answers, so it runs without a model.
+- **[watch-video](https://github.com/Javier-Briceno/watch-video)**: lets
+  Claude Code and Codex watch a local video through timestamped frames and an
+  optional transcript. Tested in CI on Windows, macOS and Linux.
 
-[Reproducibility package (study-v1.0.0)](https://github.com/dylanfandio/AutoRecLab/releases/tag/study-v1.0.0) · [Code repository](https://github.com/dylanfandio/AutoRecLab)
+## Recommender systems: research and open source
 
-## Selected work
+- **[Can AI Run Its Own Experiments?](https://github.com/dylanfandio/AutoRecLab/releases/tag/study-v1.0.0)**
+  Preprint, 2026, with two fellow students. We tested whether an AI agent can
+  run a recommender-system experiment on its own. It completed none of its 10
+  final runs. The version I built for comparison did finish. I also ran the
+  experiments and wrote the audit scripts.
+- **[RecBole, pull request #2233](https://github.com/RUCAIBox/RecBole/pull/2233)**
+  (open): reduces the GPU memory needed for one loss computation from 724 to
+  56 MiB, measured with 40,000 items.
 
-- **[SQL Learning Platform](https://github.com/Javier-Briceno/SQL-Learning-Platform)** — Five-person university project for learning and automatically evaluating SQL exercises. Built with NestJS, Angular, PostgreSQL, Prisma, and TypeScript.
-- **[SEACE Monitor](https://github.com/Javier-Briceno/seace-monitor)** — Work-in-progress monitoring system for Peru’s public-procurement portal. The Playwright-based scraping and document-acquisition core is implemented; orchestration and notifications remain in development.
-
-## Core technologies
-
-Python · TypeScript · JavaScript · SQL · PostgreSQL · Docker · n8n
+I now write most of my code with Claude Code and Codex.
