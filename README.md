@@ -1,22 +1,33 @@
 # Javier Briceño Ticona
 
 Computer science student at the University of Siegen.
-I mostly work with Python, data and AI tools.
+I build Python tools that read documents and work with email. I also work on
+recommender systems.
 
 ## Projects
 
+- **[mail-mcp](https://github.com/Javier-Briceno/mail-mcp)**: lets an AI
+  assistant search and read my Gmail and IMAP mailboxes and write drafts,
+  including replies in an existing conversation. It cannot send emails. Tested
+  in CI on Windows and Linux.
+- **[watch-video](https://github.com/Javier-Briceno/watch-video)**: lets
+  Claude Code and Codex watch a local video through timestamped frames and an
+  optional transcript. Tested in CI on Windows, macOS and Linux.
 - **[SEACE Monitor](https://github.com/Javier-Briceno/seace-monitor)**: finds
   public works tenders in Peru and reads their documents to list what a
-  company needs to apply, such as staff and experience. In a check of 146
-  tenders, about 1 in 100 extracted values was wrong. The code is private.
-- **[mail-mcp](https://github.com/Javier-Briceno/mail-mcp)**: lets an AI
-  assistant search my mailbox and write drafts. It cannot send emails.
-- **[watch-video](https://github.com/Javier-Briceno/watch-video)**: lets
-  Claude Code and Codex watch a local video through timestamped frames and a
-  transcript. Tested in CI on Windows, macOS and Linux.
+  company needs to apply, such as staff and experience. It is written in
+  Python and uses PostgreSQL. In a check of 146 tenders, about 1 in 100
+  extracted values was wrong. The code is private. The page shows a real
+  tender and what was read from it.
 - **[SQL Learning Platform](https://github.com/Javier-Briceno/SQL-Learning-Platform)**:
-  a university team project for practising SQL. I built part of the login and
-  the parts where a language model writes exercises and evaluates answers.
+  a university team project for practising SQL, with Angular, NestJS and
+  PostgreSQL. I built part of the login and the parts where a language model
+  writes exercises and evaluates answers. After the course I added access
+  checks to the backend and tests for them.
+- **[quote-checked-extraction](https://github.com/Javier-Briceno/quote-checked-extraction)**:
+  collects facts from an organisation's website with a language model. The
+  model has to quote the words behind each value, and the program rejects the
+  value if those words are not on the page.
 
 ## Research and open source
 
