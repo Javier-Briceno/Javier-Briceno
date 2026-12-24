@@ -42,7 +42,7 @@ email replies. I also work on recommender systems.
   final runs. The version I built for comparison did finish. I also ran the
   experiments and wrote the audit scripts.
 - **[RecBole, pull request #2233](https://github.com/RUCAIBox/RecBole/pull/2233)**
-  (open): reduces the GPU memory needed for one loss computation from 724 to
-  56 MiB, measured with 40,000 items.
+  (merged, December 2026): reduces the GPU memory needed for one loss computation from 724 to
+  56 MiB, measured with 40,000 items and a batch of 5 users.
 
 I now write most of my code with Claude Code and Codex.
